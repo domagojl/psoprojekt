@@ -1,0 +1,6 @@
+funkcija,statistika,p_vrijednost,znacajno,bolji_medijan
+Sphere,0.000000e+00,1.862645e-09,da,inertia_decay
+Rosenbrock,5.700000e+01,1.233369e-04,da,vanilla
+Rastrigin,2.240000e+02,8.712078e-01,ne,inertia_decay
+Ackley,3.000000e+01,3.790483e-06,da,inertia_decay
+Griewank,1.570000e+02,1.241345e-01,ne,inertia_decay
